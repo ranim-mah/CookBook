@@ -1,0 +1,291 @@
+--------- beginning of main
+02-02 08:49:05.316 11810 12037 E fb4a.msys: E[N mccw.liger]onReadError(732)=>read/error - ex: AsyncSocketException: recv() failed (peer=31.13.69.40:5222), type = Internal error, errno = 103 (Software caused connection abort), errno: 103
+02-02 08:49:05.321 11810 12111 E fb4a.msys: E[N MQTT]readErr(151)=>TCPStreamTransport readErr
+02-02 08:49:05.322 11810 12111 E fb4a.msys: E[N MQTT]onReadError(657)=>Read Error: AsyncSocketException: recv() failed (peer=31.13.69.20:443), type = Internal error, errno = 103 (Software caused connection abort)
+02-02 08:49:05.326 11810 11984 E fb4a.msys: E[N WA]_WCCXMPPStreamDisconnectHandler(335)=>xmpp/disconnect - WCIStreamStateErrorCode: 2, domain: WCIStreamState, subdomain: MCCWLigerStream: Error Domain=WCIStreamState Code=2 UserInfo=0x8000fd6c0 {MCFErrorDirectUnderlyingErrorKey=0xb40000748fcda390 "Error Domain=MCCWLigerStream Code=2 UserInfo=0x8000fd600 {MCFErrorDirectLocalizedFailureReasonKey=AsyncSocketException: recv() failed (peer=31.13.69.40:5222), type = Internal error, errno = 103 (Software caused connection abort)}"}
+02-02 08:49:05.330 11810 11984 E fb4a.msys: E[N WCCConnectionMEM]_WCCConnectionMEMLifecycleEventHandler(2168)=>[INFO] connection/xmpp/lifecycle_event/not-connected, [96.9774s]
+02-02 08:49:05.332 11810 11984 E fb4a.msys: E[N WA]_WCCXMPPStreamDoDisconnect(1223)=>xmpp/disconnect - flags: 256
+02-02 08:49:05.334 11810 11984 E fb4a.msys: E[N WCCConnectionMEM]_WCCConnectionMEMDisconnectHandler(2279)=>connection/disconnected, peer reset
+02-02 08:49:05.335 11810 11984 E fb4a.msys: E[N WCCConnectionMEM]_WCCConnectionMEMEmitStateChange(3167)=>[INFO] connection/new_state/not-connected [connection_id=238250472, wcc_source=1, wcc_reason=18]
+02-02 08:49:05.343 11810 11984 E fb4a.msys: E[C MEMConnectionManager]_MEMConnectionManagerStateChangeHandler(584)=>[Critical] MEMConnectionState updated to ID: 0 with connectionId: 238250472
+02-02 08:49:05.359 11810 11984 E fb4a.msys: E[C 1]MCCLogErrorWithTraceOrQPL(280)=>8/374/3970/65536
+02-02 08:49:05.360 11810 11984 E fb4a.msys: E[C 1]MCCLogErrorWithTraceOrQPL(280)=>8/374/3972/18
+02-02 08:49:05.361 11810 11984 E fb4a.msys: E[C mem.context]_LogConnectFailure(4890)=>Establishing connection failure reason and flags: disconnect/Doze/-1/reason/18/flags/65536/[-, -, -, -, -, -, -, -, -, peer_reset, -, -, -, -]
+02-02 08:49:05.363 11810 11984 E fb4a.msys: E[C mem.context]_LogConnectFailure(4922)=>[Happy Eyeball] Connect failed with source=1, winner stream ip=31.13.69.40, port=5222, dnsResolutionMethod=1, combined_ip_addresses=31.13.69.40
+02-02 08:49:05.368 11810 11810 E fb4a.Execution: Redirecting MSYS Execution scheduling from the UI thread to a custom executor
+02-02 08:49:05.372 11810 12004 E fb4a.msys: E[C mem.context]_NetworkStateChangedCallbackOnExecutionContext(7803)=>[INFO]skip the network state change source=4
+02-02 08:49:05.372 11810 11960 E fb4a.msys: E[N MCCWLigerStream]_NetworkChangedCallbackInternal(57)=>skip the network state change source=4
+02-02 08:49:05.374 11810 11960 E fb4a.msys: E[N MCCWLigerStream]_NetworkChangedCallbackInternal(68)=>network state change to disconnected source=1
+02-02 08:49:05.374 11810 12004 E fb4a.msys: E[C mem.context]_LogNetworkStateUpdate(7666)=>[Critical] network_state/prev/1/new/2/source/1
+02-02 08:49:05.375 11810 12004 E fb4a.msys: E[C MEMConnectionManager]_NetworkDisconnectedConnectionEventHandler(1446)=>[Debug] Start _NetworkDisconnectedConnectionEventHandler.
+02-02 08:49:05.375 11810 12004 E fb4a.msys: E[C 1]MCCLogErrorWithTraceOrQPL(280)=>8/1199/738/-1
+02-02 08:49:05.378 11810 12004 E fb4a.msys: E[C MEMConnectionManager]_NetworkDisconnectedConnectionEventHandler(1463)=>[Debug] End _NetworkDisconnectedConnectionEventHandler.
+02-02 08:49:05.388 11810 11810 E fb4a.Execution: Redirecting MSYS Execution scheduling from the UI thread to a custom executor
+02-02 08:49:05.409 11810 11983 E fb4a.msys: E[S sync]_createResponseError(270)=>Network Response D0A66F30-AF04-4BBE-B58C-0290A4150E95 contains sync error Error Domain=dgw Code=2002 UserInfo=0x8000fbd00 {MCFErrorDirectLocalizedFailureReasonKey=TransientError domain: TigonLigerErrorDomain code: 15 detail: Shutdown transport: ConnectionReset AsyncSocketException: recv() failed (peer=31.13.69.22:443), type = Internal error, errno = 103 (Software caused connection abort), 31.13.69.22:443} - Underlying error (null): Error Domain=dgw Code=2002 UserInfo=0x8000fbd00 {MCFErrorDirectLocalizedFailureReasonKey=TransientError domain: TigonLigerErrorDomain code: 15 detail: Shutdown transport: ConnectionReset AsyncSocketException: recv() failed (peer=31.13.69.22:443), type = Internal error, errno = 103 (Software caused connection abort), 31.13.69.22:443}
+02-02 08:49:05.416 11810 11984 E fb4a.msys: E[C MEMConnectionManager]__DisconnectIfNeededOnNetworkContextAsyncImpl(1268)=>[Critical] Call WCCConnectionDisconnect with event id: 5
+02-02 08:49:05.418 11810 12111 E fb4a.msys: E[N MQTT]onOSNetworkDisconnected(740)=>LigerBasedStreamTransport onOSNetworkDisconnected
+02-02 08:49:05.420 11810 11983 E fb4a.msys: E[S sync]_createResponseError(270)=>Network Response 1F02EAE2-BB80-4E01-81D4-B96D3E4D5012 contains sync error Error Domain=dgw Code=2002 UserInfo=0x8000fbf00 {MCFErrorDirectLocalizedFailureReasonKey=TransientError domain: TigonLigerErrorDomain code: 15 detail: Shutdown transport: ConnectionReset AsyncSocketException: recv() failed (peer=31.13.69.22:443), type = Internal error, errno = 103 (Software caused connection abort), 31.13.69.22:443} - Underlying error (null): Error Domain=dgw Code=2002 UserInfo=0x8000fbf00 {MCFErrorDirectLocalizedFailureReasonKey=TransientError domain: TigonLigerErrorDomain code: 15 detail: Shutdown transport: ConnectionReset AsyncSocketException: recv() failed (peer=31.13.69.22:443), type = Internal error, errno = 103 (Software caused connection abort), 31.13.69.22:443}
+02-02 08:49:05.422 11810 11984 E fb4a.msys: E[N WCCConnectionMEM]_WCCConnectionMEMEmitStateChange(3167)=>[INFO] connection/new_state/not-connected [connection_id=-1, wcc_source=0, wcc_reason=0]
+02-02 08:49:05.422 11810 11984 E fb4a.msys: E[C MEMConnectionManager]_MEMConnectionManagerStateChangeHandler(584)=>[Critical] MEMConnectionState updated to ID: 0 with connectionId: -1
+02-02 08:49:05.429 11810 11983 E fb4a.msys: E[S sync]_createResponseError(270)=>Network Response F4D3DFFD-9C7E-4058-9D0F-4083298DEB9E contains sync error Error Domain=dgw Code=2002 UserInfo=0x8000fc300 {MCFErrorDirectLocalizedFailureReasonKey=TransientError domain: TigonLigerErrorDomain code: 15 detail: Shutdown transport: ConnectionReset AsyncSocketException: recv() failed (peer=31.13.69.22:443), type = Internal error, errno = 103 (Software caused connection abort), 31.13.69.22:443} - Underlying error (null): Error Domain=dgw Code=2002 UserInfo=0x8000fc300 {MCFErrorDirectLocalizedFailureReasonKey=TransientError domain: TigonLigerErrorDomain code: 15 detail: Shutdown transport: ConnectionReset AsyncSocketException: recv() failed (peer=31.13.69.22:443), type = Internal error, errno = 103 (Software caused connection abort), 31.13.69.22:443}
+02-02 08:49:05.438 11810 11983 E fb4a.msys: E[S sync]_createResponseError(270)=>Network Response 9C22D89E-20FB-4C50-BB05-DE8AD5D2A259 contains sync error Error Domain=dgw Code=2002 UserInfo=0x8000fd140 {MCFErrorDirectLocalizedFailureReasonKey=TransientError domain: TigonLigerErrorDomain code: 15 detail: Shutdown transport: ConnectionReset AsyncSocketException: recv() failed (peer=31.13.69.22:443), type = Internal error, errno = 103 (Software caused connection abort), 31.13.69.22:443} - Underlying error (null): Error Domain=dgw Code=2002 UserInfo=0x8000fd140 {MCFErrorDirectLocalizedFailureReasonKey=TransientError domain: TigonLigerErrorDomain code: 15 detail: Shutdown transport: ConnectionReset AsyncSocketException: recv() failed (peer=31.13.69.22:443), type = Internal error, errno = 103 (Software caused connection abort), 31.13.69.22:443}
+--------- beginning of system
+02-02 08:49:06.354 23618 24299 E KernelCpuUidFullTimeReader: Negative delta from freq time for uid: 90000, delta: -1259
+02-02 08:49:06.370 11810 11984 E fb4a.msys: E[N WCCConnectionMEM]_WCCConnectionMEMReconnectFromWeakRef(1406)=>connection/reconnect reconnection aborted, should not connect
+02-02 08:49:07.470 10638 10970 E msys    : E[N mns]_OnDiskCacheGetData(632)=>Start post callback cache refresh DNS resolution
+02-02 08:49:07.484 10638 10970 E msys    : E[N mns]_LogError(228)=>Failed to resolve using system DNS resolver, getaddrinfo(): No address associated with hostname
+02-02 08:49:07.484 10638 10970 E msys    : E[N mns]_OnDiskCacheGetData(632)=>Start post callback cache refresh DNS resolution
+02-02 08:49:07.486 10638 10970 E msys    : E[N mns]_LogError(228)=>Failed to resolve using system DNS resolver, getaddrinfo(): No address associated with hostname
+02-02 08:49:08.425 10939 11138 E msys    : E[N mns]_OnDiskCacheGetData(632)=>Start post callback cache refresh DNS resolution
+02-02 08:49:08.436 10939 11138 E msys    : E[N mns]_LogError(228)=>Failed to resolve using system DNS resolver, getaddrinfo(): No address associated with hostname
+02-02 08:49:08.437 10939 11138 E msys    : E[N mns]_OnDiskCacheGetData(632)=>Start post callback cache refresh DNS resolution
+02-02 08:49:08.438 10939 11138 E msys    : E[N mns]_LogError(228)=>Failed to resolve using system DNS resolver, getaddrinfo(): No address associated with hostname
+02-02 08:49:08.833 10638 10970 E msys    : E[N mns]_OnDiskCacheGetData(632)=>Start post callback cache refresh DNS resolution
+02-02 08:49:08.843 10638 10970 E msys    : E[N mns]_LogError(228)=>Failed to resolve using system DNS resolver, getaddrinfo(): No address associated with hostname
+02-02 08:49:08.904 10638 10970 E msys    : E[N mns]_OnDiskCacheGetData(632)=>Start post callback cache refresh DNS resolution
+02-02 08:49:08.918 10638 10970 E msys    : E[N mns]_LogError(228)=>Failed to resolve using system DNS resolver, getaddrinfo(): No address associated with hostname
+02-02 08:49:09.608  1439  1439 E thermal_src: get_tpcb_from_kernel:error -1. retry...
+02-02 08:49:09.608  1439  1439 E thermal_src: set_ttj_to_kernel 1:error -1
+02-02 08:49:11.157  1159  1159 E sehhealth-service: sehtBinder.get() is null
+02-02 08:49:11.176 23618 23618 E PocketModeEvent: PocketModeSetting is off 
+02-02 08:49:11.177 25297 25297 E SDHMS:SDHMS_UTIL_IO: e = /sys/class/power_supply/battery/chg_type: open failed: ENOENT (No such file or directory)
+02-02 08:49:14.692 10638 10970 E msys    : E[N mns]_OnDiskCacheGetData(632)=>Start post callback cache refresh DNS resolution
+02-02 08:49:14.703 10638 10970 E msys    : E[N mns]_LogError(228)=>Failed to resolve using system DNS resolver, getaddrinfo(): No address associated with hostname
+02-02 08:49:14.703 10638 10970 E msys    : E[N mns]_OnDiskCacheGetData(632)=>Start post callback cache refresh DNS resolution
+02-02 08:49:14.706 10638 10970 E msys    : E[N mns]_LogError(228)=>Failed to resolve using system DNS resolver, getaddrinfo(): No address associated with hostname
+02-02 08:49:15.166 10939 11138 E msys    : E[N mns]_OnDiskCacheGetData(632)=>Start post callback cache refresh DNS resolution
+02-02 08:49:15.180 10939 11138 E msys    : E[N mns]_LogError(228)=>Failed to resolve using system DNS resolver, getaddrinfo(): No address associated with hostname
+02-02 08:49:15.181 10939 11138 E msys    : E[N mns]_OnDiskCacheGetData(632)=>Start post callback cache refresh DNS resolution
+02-02 08:49:15.183 10939 11138 E msys    : E[N mns]_LogError(228)=>Failed to resolve using system DNS resolver, getaddrinfo(): No address associated with hostname
+02-02 08:49:15.679 10638 10970 E msys    : E[N mns]_OnDiskCacheGetData(632)=>Start post callback cache refresh DNS resolution
+02-02 08:49:15.689 10638 10970 E msys    : E[N mns]_LogError(228)=>Failed to resolve using system DNS resolver, getaddrinfo(): No address associated with hostname
+02-02 08:49:15.984 10638 10970 E msys    : E[N mns]_OnDiskCacheGetData(632)=>Start post callback cache refresh DNS resolution
+02-02 08:49:15.996 10638 10970 E msys    : E[N mns]_LogError(228)=>Failed to resolve using system DNS resolver, getaddrinfo(): No address associated with hostname
+02-02 08:49:17.458  3068 13156 E pageboostd: alp start : app comranimrecipeapp
+02-02 08:49:17.481  3068 13156 E pageboostd: comranimrecipeapp, amt 60086992 scnt 10 fcnt 0
+02-02 08:49:17.482  3068 13156 E pageboostd: comranimrecipeapp, amt 24805376 scnt 5 fcnt 2
+02-02 08:49:17.482  3068 13156 E pageboostd: alp end : app comranimrecipeapp data_amount 84892368
+02-02 08:49:17.494  1196  1196 E SurfaceFlinger: Out of order buffers detected for RequestedLayerState{com.sec.android.app.launcher/com.sec.android.app.launcher.activities.LauncherActivity$_24635#90154 parentId=56999} producedId=544 frameNumber=56 -> producedId=544 frameNumber=12
+02-02 08:49:17.527  1196  1196 E SurfaceFlinger: Out of order buffers detected for RequestedLayerState{com.sec.android.app.launcher/com.sec.android.app.launcher.activities.LauncherActivity$_24635#90154 parentId=56999} producedId=544 frameNumber=56 -> producedId=544 frameNumber=13
+02-02 08:49:17.540  3068  3068 E pageboostd: Received HALT command code 2
+02-02 08:49:17.560  1196  1196 E SurfaceFlinger: Out of order buffers detected for RequestedLayerState{com.sec.android.app.launcher/com.sec.android.app.launcher.activities.LauncherActivity$_24635#90154 parentId=56999} producedId=544 frameNumber=56 -> producedId=544 frameNumber=14
+02-02 08:49:17.644  1196  1196 E SurfaceFlinger: Out of order buffers detected for RequestedLayerState{com.sec.android.app.launcher/com.sec.android.app.launcher.activities.LauncherActivity$_24635#90154 parentId=56999} producedId=544 frameNumber=56 -> producedId=544 frameNumber=15
+02-02 08:49:17.648 13157 13176 E QT      : [QT]file does not exist
+02-02 08:49:17.660  1196  1196 E SurfaceFlinger: Out of order buffers detected for RequestedLayerState{com.sec.android.app.launcher/com.sec.android.app.launcher.activities.LauncherActivity$_24635#90154 parentId=56999} producedId=544 frameNumber=56 -> producedId=544 frameNumber=16
+02-02 08:49:17.677  1196  1196 E SurfaceFlinger: Out of order buffers detected for RequestedLayerState{com.sec.android.app.launcher/com.sec.android.app.launcher.activities.LauncherActivity$_24635#90154 parentId=56999} producedId=544 frameNumber=56 -> producedId=544 frameNumber=17
+02-02 08:49:17.694  1196  1196 E SurfaceFlinger: Out of order buffers detected for RequestedLayerState{com.sec.android.app.launcher/com.sec.android.app.launcher.activities.LauncherActivity$_24635#90154 parentId=56999} producedId=544 frameNumber=56 -> producedId=544 frameNumber=18
+02-02 08:49:17.710  1196  1196 E SurfaceFlinger: Out of order buffers detected for RequestedLayerState{com.sec.android.app.launcher/com.sec.android.app.launcher.activities.LauncherActivity$_24635#90154 parentId=56999} producedId=544 frameNumber=56 -> producedId=544 frameNumber=19
+02-02 08:49:17.727  1196  1196 E SurfaceFlinger: Out of order buffers detected for RequestedLayerState{com.sec.android.app.launcher/com.sec.android.app.launcher.activities.LauncherActivity$_24635#90154 parentId=56999} producedId=544 frameNumber=56 -> producedId=544 frameNumber=20
+02-02 08:49:17.744  1196  1196 E SurfaceFlinger: Out of order buffers detected for RequestedLayerState{com.sec.android.app.launcher/com.sec.android.app.launcher.activities.LauncherActivity$_24635#90154 parentId=56999} producedId=544 frameNumber=56 -> producedId=544 frameNumber=21
+02-02 08:49:17.760  1196  1196 E SurfaceFlinger: Out of order buffers detected for RequestedLayerState{com.sec.android.app.launcher/com.sec.android.app.launcher.activities.LauncherActivity$_24635#90154 parentId=56999} producedId=544 frameNumber=56 -> producedId=544 frameNumber=22
+02-02 08:49:17.777  1196  1196 E SurfaceFlinger: Out of order buffers detected for RequestedLayerState{com.sec.android.app.launcher/com.sec.android.app.launcher.activities.LauncherActivity$_24635#90154 parentId=56999} producedId=544 frameNumber=56 -> producedId=544 frameNumber=23
+02-02 08:49:17.999 13157 13192 E ReactNativeJS: { [Error: @clerk/clerk-expo: Missing publishableKey. You can get your key at https://dashboard.clerk.com/last-active?path=api-keys.]
+02-02 08:49:17.999 13157 13192 E ReactNativeJS:   componentStack: '\n    at ClerkProvider (address at index.android.bundle:1:1462433)\n    at RootLayout (address at index.android.bundle:1:1659855)\n    at Suspense (<anonymous>)\n    at Route (address at index.android.bundle:1:913970)\n    at BaseRoute (address at index.android.bundle:1:920856)\n    at StaticContainer (address at index.android.bundle:1:885295)\n    at EnsureSingleNavigator (address at index.android.bundle:1:832049)\n    at SceneView (address at index.android.bundle:1:883089)\n    at PreventRemoveProvider (address at index.android.bundle:1:863452)\n    at NavigationStateListenerProvider (address at index.android.bundle:1:890611)\n    at NavigationContent (address at index.android.bundle:1:880184)\n    at anonymous (address at index.android.bundle:1:880087)\n    at Content (address at index.android.bundle:1:1125856)\n    at RNCSafeAreaProvider (<anonymous>)\n    at SafeAreaProvider (address at index.android.bundle:1:963233)\n    at LinkPreviewContextProvider (address at index.android.bundle:1:1037013)\n    at anonymous (address at index.android.bundle:1:1124766)\n    at ThemeProvider (address at index.android.bundle:1:834205)\n    at EnsureSingleNavigator (address at index.android.bundle:1:832049)\n    at BaseNavigationContainer (address at index.android.bundle:1:810815)\n    at NavigationContainerInner (address at index.android.bundle:1:1127715)\n    at ContextNavigator (address at index.android.bundle:1:1124995)\n    at ExpoRoot (address at index.android.bundle:1:1124639)\n    at App (<anonymous>)\n    at RCTView (<anonymous>)\n    at View (address at index.android.bundle:1:468330)\n    at AppContainer (address at index.android.bundle:1:467658)',
+02-02 08:49:17.999 13157 13192 E ReactNativeJS:   isComponentError: true }
+--------- beginning of crash
+02-02 08:49:18.004 13157 13193 E AndroidRuntime: FATAL EXCEPTION: mqt_v_native
+02-02 08:49:18.004 13157 13193 E AndroidRuntime: Process: com.ranim.recipeapp, PID: 13157
+02-02 08:49:18.004 13157 13193 E AndroidRuntime: com.facebook.react.common.JavascriptException: Error: @clerk/clerk-expo: Missing publishableKey. You can get your key at https://dashboard.clerk.com/last-active?path=api-keys.
+02-02 08:49:18.004 13157 13193 E AndroidRuntime: 
+02-02 08:49:18.004 13157 13193 E AndroidRuntime: This error is located at:
+02-02 08:49:18.004 13157 13193 E AndroidRuntime:     at ClerkProvider (address at index.android.bundle:1:1462433)
+02-02 08:49:18.004 13157 13193 E AndroidRuntime:     at RootLayout (address at index.android.bundle:1:1659855)
+02-02 08:49:18.004 13157 13193 E AndroidRuntime:     at Suspense (<anonymous>)
+02-02 08:49:18.004 13157 13193 E AndroidRuntime:     at Route (address at index.android.bundle:1:913970)
+02-02 08:49:18.004 13157 13193 E AndroidRuntime:     at BaseRoute (address at index.android.bundle:1:920856)
+02-02 08:49:18.004 13157 13193 E AndroidRuntime:     at StaticContainer (address at index.android.bundle:1:885295)
+02-02 08:49:18.004 13157 13193 E AndroidRuntime:     at EnsureSingleNavigator (address at index.android.bundle:1:832049)
+02-02 08:49:18.004 13157 13193 E AndroidRuntime:     at SceneView (address at index.android.bundle:1:883089)
+02-02 08:49:18.004 13157 13193 E AndroidRuntime:     at PreventRemoveProvider (address at index.android.bundle:1:863452)
+02-02 08:49:18.004 13157 13193 E AndroidRuntime:     at NavigationStateListenerProvider (address at index.android.bundle:1:890611)
+02-02 08:49:18.004 13157 13193 E AndroidRuntime:     at NavigationContent (address at index.android.bundle:1:880184)
+02-02 08:49:18.004 13157 13193 E AndroidRuntime:     at anonymous (address at index.android.bundle:1:880087)
+02-02 08:49:18.004 13157 13193 E AndroidRuntime:     at Content (address at index.android.bundle:1:1125856)
+02-02 08:49:18.004 13157 13193 E AndroidRuntime:     at RNCSafeAreaProvider (<anonymous>)
+02-02 08:49:18.004 13157 13193 E AndroidRuntime:     at SafeAreaProvider (address at index.android.bundle:1:963233)
+02-02 08:49:18.004 13157 13193 E AndroidRuntime:     at LinkPreviewContextProvider (address at index.android.bundle:1:1037013)
+02-02 08:49:18.004 13157 13193 E AndroidRuntime:     at anonymous (address at index.android.bundle:1:1124766)
+02-02 08:49:18.004 13157 13193 E AndroidRuntime:     at ThemeProvider (address at index.android.bundle:1:834205)
+02-02 08:49:18.004 13157 13193 E AndroidRuntime:     at EnsureSingleNavigator (address at index.android.bundle:1:832049)
+02-02 08:49:18.004 13157 13193 E AndroidRuntime:     at BaseNavigationContainer (address at index.android.bundle:1:810815)
+02-02 08:49:18.004 13157 13193 E AndroidRuntime:     at NavigationContainerInner (address at index.android.bundle:1:1127715)
+02-02 08:49:18.004 13157 13193 E AndroidRuntime:     at ContextNavigator (address at index.android.bundle:1:1124995)
+02-02 08:49:18.004 13157 13193 E AndroidRuntime:     at ExpoRoot (address at index.android.bundle:1:1124639)
+02-02 08:49:18.004 13157 13193 E AndroidRuntime:     at App (<anonymous>)
+02-02 08:49:18.004 13157 13193 E AndroidRuntime:     at RCTView (<anonymous>)
+02-02 08:49:18.004 13157 13193 E AndroidRuntime:     at View (address at index.android.bundle:1:468330)
+02-02 08:49:18.004 13157 13193 E AndroidRuntime:     at AppContainer (address at index.android.bundle:1:467658), stack:
+02-02 08:49:18.004 13157 13193 E AndroidRuntime: throwMissingPublishableKeyError@1:1140718
+02-02 08:49:18.004 13157 13193 E AndroidRuntime: anonymous@1:1451236
+02-02 08:49:18.004 13157 13193 E AndroidRuntime: ClerkProvider@1:1462675
+02-02 08:49:18.004 13157 13193 E AndroidRuntime: renderWithHooks@1:227297
+02-02 08:49:18.004 13157 13193 E AndroidRuntime: updateFunctionComponent@1:246076
+02-02 08:49:18.004 13157 13193 E AndroidRuntime: beginWork@1:253903
+02-02 08:49:18.004 13157 13193 E AndroidRuntime: performUnitOfWork@1:272534
+02-02 08:49:18.004 13157 13193 E AndroidRuntime: workLoopSync@1:271542
+02-02 08:49:18.004 13157 13193 E AndroidRuntime: renderRootSync@1:271374
+02-02 08:49:18.004 13157 13193 E AndroidRuntime: performWorkOnRoot@1:269020
+02-02 08:49:18.004 13157 13193 E AndroidRuntime: performWorkOnRootViaSchedulerTask@1:222757
+02-02 08:49:18.004 13157 13193 E AndroidRuntime: 
+02-02 08:49:18.004 13157 13193 E AndroidRuntime: 	at com.facebook.react.modules.core.ExceptionsManagerModule.reportException(ExceptionsManagerModule.kt:52)
+02-02 08:49:18.004 13157 13193 E AndroidRuntime: 	at com.facebook.jni.NativeRunnable.run(Native Method)
+02-02 08:49:18.004 13157 13193 E AndroidRuntime: 	at android.os.Handler.handleCallback(Handler.java:959)
+02-02 08:49:18.004 13157 13193 E AndroidRuntime: 	at android.os.Handler.dispatchMessage(Handler.java:100)
+02-02 08:49:18.004 13157 13193 E AndroidRuntime: 	at com.facebook.react.bridge.queue.MessageQueueThreadHandler.dispatchMessage(MessageQueueThreadHandler.kt:21)
+02-02 08:49:18.004 13157 13193 E AndroidRuntime: 	at android.os.Looper.loopOnce(Looper.java:257)
+02-02 08:49:18.004 13157 13193 E AndroidRuntime: 	at android.os.Looper.loop(Looper.java:342)
+02-02 08:49:18.004 13157 13193 E AndroidRuntime: 	at com.facebook.react.bridge.queue.MessageQueueThreadImpl$Companion.startNewBackgroundThread$lambda$1(MessageQueueThreadImpl.kt:175)
+02-02 08:49:18.004 13157 13193 E AndroidRuntime: 	at com.facebook.react.bridge.queue.MessageQueueThreadImpl$Companion.$r8$lambda$ldnZnqelhYFctGaUKkOKYj5rxo4(Unknown Source:0)
+02-02 08:49:18.004 13157 13193 E AndroidRuntime: 	at com.facebook.react.bridge.queue.MessageQueueThreadImpl$Companion$$ExternalSyntheticLambda0.run(D8$$SyntheticClass:0)
+02-02 08:49:18.004 13157 13193 E AndroidRuntime: 	at java.lang.Thread.run(Thread.java:1563)
+02-02 08:49:18.077 24107 24107 E {OngoingActivityController}: getTaskInfo find task 1633 fail. taskInfoList.size:3
+02-02 08:49:18.098 24635 26547 E FrameEvents: addRelease: Did not find frame.
+02-02 08:49:18.143  1196  1196 E SurfaceFlinger: Out of order buffers detected for RequestedLayerState{com.sec.android.app.launcher/com.sec.android.app.launcher.activities.LauncherActivity$_24635#90154 parentId=56999} producedId=545 frameNumber=56 -> producedId=545 frameNumber=2
+02-02 08:49:18.160  1196  1196 E SurfaceFlinger: Out of order buffers detected for RequestedLayerState{com.sec.android.app.launcher/com.sec.android.app.launcher.activities.LauncherActivity$_24635#90154 parentId=56999} producedId=545 frameNumber=56 -> producedId=545 frameNumber=3
+02-02 08:49:18.176  1196  1196 E SurfaceFlinger: Out of order buffers detected for RequestedLayerState{com.sec.android.app.launcher/com.sec.android.app.launcher.activities.LauncherActivity$_24635#90154 parentId=56999} producedId=545 frameNumber=56 -> producedId=545 frameNumber=4
+02-02 08:49:18.193  1196  1196 E SurfaceFlinger: Out of order buffers detected for RequestedLayerState{com.sec.android.app.launcher/com.sec.android.app.launcher.activities.LauncherActivity$_24635#90154 parentId=56999} producedId=545 frameNumber=56 -> producedId=545 frameNumber=5
+02-02 08:49:18.210  1196  1196 E SurfaceFlinger: Out of order buffers detected for RequestedLayerState{com.sec.android.app.launcher/com.sec.android.app.launcher.activities.LauncherActivity$_24635#90154 parentId=56999} producedId=545 frameNumber=56 -> producedId=545 frameNumber=6
+02-02 08:49:18.223 24635 24635 E SurfaceComposerClient: SurfaceComposerClient::Transaction::setAlpha: invalid alpha -0.036060, clamping
+02-02 08:49:18.226  1196  1196 E SurfaceFlinger: Out of order buffers detected for RequestedLayerState{com.sec.android.app.launcher/com.sec.android.app.launcher.activities.LauncherActivity$_24635#90154 parentId=56999} producedId=545 frameNumber=56 -> producedId=545 frameNumber=7
+02-02 08:49:18.240 24635 24635 E SurfaceComposerClient: SurfaceComposerClient::Transaction::setAlpha: invalid alpha -0.048655, clamping
+02-02 08:49:18.243  1196  1196 E SurfaceFlinger: Out of order buffers detected for RequestedLayerState{com.sec.android.app.launcher/com.sec.android.app.launcher.activities.LauncherActivity$_24635#90154 parentId=56999} producedId=545 frameNumber=56 -> producedId=545 frameNumber=8
+02-02 08:49:18.256 24635 24635 E SurfaceComposerClient: SurfaceComposerClient::Transaction::setAlpha: invalid alpha -0.023157, clamping
+02-02 08:49:18.260  1196  1196 E SurfaceFlinger: Out of order buffers detected for RequestedLayerState{com.sec.android.app.launcher/com.sec.android.app.launcher.activities.LauncherActivity$_24635#90154 parentId=56999} producedId=545 frameNumber=56 -> producedId=545 frameNumber=9
+02-02 08:49:18.276  1196  1196 E SurfaceFlinger: Out of order buffers detected for RequestedLayerState{com.sec.android.app.launcher/com.sec.android.app.launcher.activities.LauncherActivity$_24635#90154 parentId=56999} producedId=545 frameNumber=56 -> producedId=545 frameNumber=10
+02-02 08:49:18.293  1196  1196 E SurfaceFlinger: Out of order buffers detected for RequestedLayerState{com.sec.android.app.launcher/com.sec.android.app.launcher.activities.LauncherActivity$_24635#90154 parentId=56999} producedId=545 frameNumber=56 -> producedId=545 frameNumber=11
+02-02 08:49:18.306 13157 13191 E unknown:SurfaceMountingManager: Stopping surface [1]
+02-02 08:49:18.312 13157 13157 E unknown:ReactNative: Tried to remove non-existent frame callback
+02-02 08:49:18.313 13157 13157 E unknown:SurfaceMountingManager: Surface [1] was stopped on SurfaceMountingManager.
+02-02 08:49:20.719 23618 23699 E Watchdog: !@Sync: 4081 heap(MB): 119 / 136 FD: 1044 [2026-02-02 08:49:20.719]
+02-02 08:49:21.911 10638 10970 E msys    : E[N mns]_OnDiskCacheGetData(632)=>Start post callback cache refresh DNS resolution
+02-02 08:49:21.915  3068 13223 E pageboostd: alp start : app comranimrecipeapp
+02-02 08:49:21.919 10638 10970 E msys    : E[N mns]_LogError(228)=>Failed to resolve using system DNS resolver, getaddrinfo(): No address associated with hostname
+02-02 08:49:21.919 10638 10970 E msys    : E[N mns]_OnDiskCacheGetData(632)=>Start post callback cache refresh DNS resolution
+02-02 08:49:21.923 10638 10970 E msys    : E[N mns]_LogError(228)=>Failed to resolve using system DNS resolver, getaddrinfo(): No address associated with hostname
+02-02 08:49:21.924  3068 13223 E pageboostd: comranimrecipeapp, amt 60086992 scnt 10 fcnt 0
+02-02 08:49:21.926  3068 13223 E pageboostd: comranimrecipeapp, amt 24805376 scnt 5 fcnt 2
+02-02 08:49:21.926  3068 13223 E pageboostd: alp end : app comranimrecipeapp data_amount 84892368
+02-02 08:49:21.938  1196  1196 E SurfaceFlinger: Out of order buffers detected for RequestedLayerState{com.sec.android.app.launcher/com.sec.android.app.launcher.activities.LauncherActivity$_24635#90154 parentId=56999} producedId=545 frameNumber=56 -> producedId=545 frameNumber=12
+02-02 08:49:21.988  1196  1196 E SurfaceFlinger: Out of order buffers detected for RequestedLayerState{com.sec.android.app.launcher/com.sec.android.app.launcher.activities.LauncherActivity$_24635#90154 parentId=56999} producedId=545 frameNumber=56 -> producedId=545 frameNumber=13
+02-02 08:49:21.999  3068  3068 E pageboostd: Received HALT command code 2
+02-02 08:49:22.021  1196  1196 E SurfaceFlinger: Out of order buffers detected for RequestedLayerState{com.sec.android.app.launcher/com.sec.android.app.launcher.activities.LauncherActivity$_24635#90154 parentId=56999} producedId=545 frameNumber=56 -> producedId=545 frameNumber=14
+02-02 08:49:22.088  1196  1196 E SurfaceFlinger: Out of order buffers detected for RequestedLayerState{com.sec.android.app.launcher/com.sec.android.app.launcher.activities.LauncherActivity$_24635#90154 parentId=56999} producedId=545 frameNumber=56 -> producedId=545 frameNumber=15
+02-02 08:49:22.101 13225 13243 E QT      : [QT]file does not exist
+02-02 08:49:22.104  1196  1196 E SurfaceFlinger: Out of order buffers detected for RequestedLayerState{com.sec.android.app.launcher/com.sec.android.app.launcher.activities.LauncherActivity$_24635#90154 parentId=56999} producedId=545 frameNumber=56 -> producedId=545 frameNumber=16
+02-02 08:49:22.121  1196  1196 E SurfaceFlinger: Out of order buffers detected for RequestedLayerState{com.sec.android.app.launcher/com.sec.android.app.launcher.activities.LauncherActivity$_24635#90154 parentId=56999} producedId=545 frameNumber=56 -> producedId=545 frameNumber=17
+02-02 08:49:22.138  1196  1196 E SurfaceFlinger: Out of order buffers detected for RequestedLayerState{com.sec.android.app.launcher/com.sec.android.app.launcher.activities.LauncherActivity$_24635#90154 parentId=56999} producedId=545 frameNumber=56 -> producedId=545 frameNumber=18
+02-02 08:49:22.154  1196  1196 E SurfaceFlinger: Out of order buffers detected for RequestedLayerState{com.sec.android.app.launcher/com.sec.android.app.launcher.activities.LauncherActivity$_24635#90154 parentId=56999} producedId=545 frameNumber=56 -> producedId=545 frameNumber=19
+02-02 08:49:22.171  1196  1196 E SurfaceFlinger: Out of order buffers detected for RequestedLayerState{com.sec.android.app.launcher/com.sec.android.app.launcher.activities.LauncherActivity$_24635#90154 parentId=56999} producedId=545 frameNumber=56 -> producedId=545 frameNumber=20
+02-02 08:49:22.188  1196  1196 E SurfaceFlinger: Out of order buffers detected for RequestedLayerState{com.sec.android.app.launcher/com.sec.android.app.launcher.activities.LauncherActivity$_24635#90154 parentId=56999} producedId=545 frameNumber=56 -> producedId=545 frameNumber=21
+02-02 08:49:22.204  1196  1196 E SurfaceFlinger: Out of order buffers detected for RequestedLayerState{com.sec.android.app.launcher/com.sec.android.app.launcher.activities.LauncherActivity$_24635#90154 parentId=56999} producedId=545 frameNumber=56 -> producedId=545 frameNumber=22
+02-02 08:49:22.221  1196  1196 E SurfaceFlinger: Out of order buffers detected for RequestedLayerState{com.sec.android.app.launcher/com.sec.android.app.launcher.activities.LauncherActivity$_24635#90154 parentId=56999} producedId=545 frameNumber=56 -> producedId=545 frameNumber=23
+02-02 08:49:22.460 13225 13258 E ReactNativeJS: { [Error: @clerk/clerk-expo: Missing publishableKey. You can get your key at https://dashboard.clerk.com/last-active?path=api-keys.]
+02-02 08:49:22.460 13225 13258 E ReactNativeJS:   componentStack: '\n    at ClerkProvider (address at index.android.bundle:1:1462433)\n    at RootLayout (address at index.android.bundle:1:1659855)\n    at Suspense (<anonymous>)\n    at Route (address at index.android.bundle:1:913970)\n    at BaseRoute (address at index.android.bundle:1:920856)\n    at StaticContainer (address at index.android.bundle:1:885295)\n    at EnsureSingleNavigator (address at index.android.bundle:1:832049)\n    at SceneView (address at index.android.bundle:1:883089)\n    at PreventRemoveProvider (address at index.android.bundle:1:863452)\n    at NavigationStateListenerProvider (address at index.android.bundle:1:890611)\n    at NavigationContent (address at index.android.bundle:1:880184)\n    at anonymous (address at index.android.bundle:1:880087)\n    at Content (address at index.android.bundle:1:1125856)\n    at RNCSafeAreaProvider (<anonymous>)\n    at SafeAreaProvider (address at index.android.bundle:1:963233)\n    at LinkPreviewContextProvider (address at index.android.bundle:1:1037013)\n    at anonymous (address at index.android.bundle:1:1124766)\n    at ThemeProvider (address at index.android.bundle:1:834205)\n    at EnsureSingleNavigator (address at index.android.bundle:1:832049)\n    at BaseNavigationContainer (address at index.android.bundle:1:810815)\n    at NavigationContainerInner (address at index.android.bundle:1:1127715)\n    at ContextNavigator (address at index.android.bundle:1:1124995)\n    at ExpoRoot (address at index.android.bundle:1:1124639)\n    at App (<anonymous>)\n    at RCTView (<anonymous>)\n    at View (address at index.android.bundle:1:468330)\n    at AppContainer (address at index.android.bundle:1:467658)',
+02-02 08:49:22.460 13225 13258 E ReactNativeJS:   isComponentError: true }
+02-02 08:49:22.464 13225 13259 E AndroidRuntime: FATAL EXCEPTION: mqt_v_native
+02-02 08:49:22.464 13225 13259 E AndroidRuntime: Process: com.ranim.recipeapp, PID: 13225
+02-02 08:49:22.464 13225 13259 E AndroidRuntime: com.facebook.react.common.JavascriptException: Error: @clerk/clerk-expo: Missing publishableKey. You can get your key at https://dashboard.clerk.com/last-active?path=api-keys.
+02-02 08:49:22.464 13225 13259 E AndroidRuntime: 
+02-02 08:49:22.464 13225 13259 E AndroidRuntime: This error is located at:
+02-02 08:49:22.464 13225 13259 E AndroidRuntime:     at ClerkProvider (address at index.android.bundle:1:1462433)
+02-02 08:49:22.464 13225 13259 E AndroidRuntime:     at RootLayout (address at index.android.bundle:1:1659855)
+02-02 08:49:22.464 13225 13259 E AndroidRuntime:     at Suspense (<anonymous>)
+02-02 08:49:22.464 13225 13259 E AndroidRuntime:     at Route (address at index.android.bundle:1:913970)
+02-02 08:49:22.464 13225 13259 E AndroidRuntime:     at BaseRoute (address at index.android.bundle:1:920856)
+02-02 08:49:22.464 13225 13259 E AndroidRuntime:     at StaticContainer (address at index.android.bundle:1:885295)
+02-02 08:49:22.464 13225 13259 E AndroidRuntime:     at EnsureSingleNavigator (address at index.android.bundle:1:832049)
+02-02 08:49:22.464 13225 13259 E AndroidRuntime:     at SceneView (address at index.android.bundle:1:883089)
+02-02 08:49:22.464 13225 13259 E AndroidRuntime:     at PreventRemoveProvider (address at index.android.bundle:1:863452)
+02-02 08:49:22.464 13225 13259 E AndroidRuntime:     at NavigationStateListenerProvider (address at index.android.bundle:1:890611)
+02-02 08:49:22.464 13225 13259 E AndroidRuntime:     at NavigationContent (address at index.android.bundle:1:880184)
+02-02 08:49:22.464 13225 13259 E AndroidRuntime:     at anonymous (address at index.android.bundle:1:880087)
+02-02 08:49:22.464 13225 13259 E AndroidRuntime:     at Content (address at index.android.bundle:1:1125856)
+02-02 08:49:22.464 13225 13259 E AndroidRuntime:     at RNCSafeAreaProvider (<anonymous>)
+02-02 08:49:22.464 13225 13259 E AndroidRuntime:     at SafeAreaProvider (address at index.android.bundle:1:963233)
+02-02 08:49:22.464 13225 13259 E AndroidRuntime:     at LinkPreviewContextProvider (address at index.android.bundle:1:1037013)
+02-02 08:49:22.464 13225 13259 E AndroidRuntime:     at anonymous (address at index.android.bundle:1:1124766)
+02-02 08:49:22.464 13225 13259 E AndroidRuntime:     at ThemeProvider (address at index.android.bundle:1:834205)
+02-02 08:49:22.464 13225 13259 E AndroidRuntime:     at EnsureSingleNavigator (address at index.android.bundle:1:832049)
+02-02 08:49:22.464 13225 13259 E AndroidRuntime:     at BaseNavigationContainer (address at index.android.bundle:1:810815)
+02-02 08:49:22.464 13225 13259 E AndroidRuntime:     at NavigationContainerInner (address at index.android.bundle:1:1127715)
+02-02 08:49:22.464 13225 13259 E AndroidRuntime:     at ContextNavigator (address at index.android.bundle:1:1124995)
+02-02 08:49:22.464 13225 13259 E AndroidRuntime:     at ExpoRoot (address at index.android.bundle:1:1124639)
+02-02 08:49:22.464 13225 13259 E AndroidRuntime:     at App (<anonymous>)
+02-02 08:49:22.464 13225 13259 E AndroidRuntime:     at RCTView (<anonymous>)
+02-02 08:49:22.464 13225 13259 E AndroidRuntime:     at View (address at index.android.bundle:1:468330)
+02-02 08:49:22.464 13225 13259 E AndroidRuntime:     at AppContainer (address at index.android.bundle:1:467658), stack:
+02-02 08:49:22.464 13225 13259 E AndroidRuntime: throwMissingPublishableKeyError@1:1140718
+02-02 08:49:22.464 13225 13259 E AndroidRuntime: anonymous@1:1451236
+02-02 08:49:22.464 13225 13259 E AndroidRuntime: ClerkProvider@1:1462675
+02-02 08:49:22.464 13225 13259 E AndroidRuntime: renderWithHooks@1:227297
+02-02 08:49:22.464 13225 13259 E AndroidRuntime: updateFunctionComponent@1:246076
+02-02 08:49:22.464 13225 13259 E AndroidRuntime: beginWork@1:253903
+02-02 08:49:22.464 13225 13259 E AndroidRuntime: performUnitOfWork@1:272534
+02-02 08:49:22.464 13225 13259 E AndroidRuntime: workLoopSync@1:271542
+02-02 08:49:22.464 13225 13259 E AndroidRuntime: renderRootSync@1:271374
+02-02 08:49:22.464 13225 13259 E AndroidRuntime: performWorkOnRoot@1:269020
+02-02 08:49:22.464 13225 13259 E AndroidRuntime: performWorkOnRootViaSchedulerTask@1:222757
+02-02 08:49:22.464 13225 13259 E AndroidRuntime: 
+02-02 08:49:22.464 13225 13259 E AndroidRuntime: 	at com.facebook.react.modules.core.ExceptionsManagerModule.reportException(ExceptionsManagerModule.kt:52)
+02-02 08:49:22.464 13225 13259 E AndroidRuntime: 	at com.facebook.jni.NativeRunnable.run(Native Method)
+02-02 08:49:22.464 13225 13259 E AndroidRuntime: 	at android.os.Handler.handleCallback(Handler.java:959)
+02-02 08:49:22.464 13225 13259 E AndroidRuntime: 	at android.os.Handler.dispatchMessage(Handler.java:100)
+02-02 08:49:22.464 13225 13259 E AndroidRuntime: 	at com.facebook.react.bridge.queue.MessageQueueThreadHandler.dispatchMessage(MessageQueueThreadHandler.kt:21)
+02-02 08:49:22.464 13225 13259 E AndroidRuntime: 	at android.os.Looper.loopOnce(Looper.java:257)
+02-02 08:49:22.464 13225 13259 E AndroidRuntime: 	at android.os.Looper.loop(Looper.java:342)
+02-02 08:49:22.464 13225 13259 E AndroidRuntime: 	at com.facebook.react.bridge.queue.MessageQueueThreadImpl$Companion.startNewBackgroundThread$lambda$1(MessageQueueThreadImpl.kt:175)
+02-02 08:49:22.464 13225 13259 E AndroidRuntime: 	at com.facebook.react.bridge.queue.MessageQueueThreadImpl$Companion.$r8$lambda$ldnZnqelhYFctGaUKkOKYj5rxo4(Unknown Source:0)
+02-02 08:49:22.464 13225 13259 E AndroidRuntime: 	at com.facebook.react.bridge.queue.MessageQueueThreadImpl$Companion$$ExternalSyntheticLambda0.run(D8$$SyntheticClass:0)
+02-02 08:49:22.464 13225 13259 E AndroidRuntime: 	at java.lang.Thread.run(Thread.java:1563)
+02-02 08:49:22.515 23618 23696 E ClientLifecycleManager: Failed to deliver pending transaction
+02-02 08:49:22.515 23618 23696 E ClientLifecycleManager: android.os.DeadObjectException
+02-02 08:49:22.515 23618 23696 E ClientLifecycleManager: 	at android.os.BinderProxy.transactNative(Native Method)
+02-02 08:49:22.515 23618 23696 E ClientLifecycleManager: 	at android.os.BinderProxy.transact(BinderProxy.java:655)
+02-02 08:49:22.515 23618 23696 E ClientLifecycleManager: 	at android.app.IApplicationThread$Stub$Proxy.scheduleTransaction(IApplicationThread.java:2165)
+02-02 08:49:22.515 23618 23696 E ClientLifecycleManager: 	at android.app.servertransaction.ClientTransaction.schedule(ClientTransaction.java:230)
+02-02 08:49:22.515 23618 23696 E ClientLifecycleManager: 	at com.android.server.wm.ClientLifecycleManager.scheduleTransaction(qb/104310738 3cd2a220724be75d398de93d6ef1088eb63aa6fa83def573e4828aa7ae081c44:7)
+02-02 08:49:22.515 23618 23696 E ClientLifecycleManager: 	at com.android.server.wm.ClientLifecycleManager.dispatchPendingTransactions(qb/104310738 3cd2a220724be75d398de93d6ef1088eb63aa6fa83def573e4828aa7ae081c44:40)
+02-02 08:49:22.515 23618 23696 E ClientLifecycleManager: 	at com.android.server.wm.RootWindowContainer.performSurfacePlacementNoTrace(qb/104310738 3cd2a220724be75d398de93d6ef1088eb63aa6fa83def573e4828aa7ae081c44:94)
+02-02 08:49:22.515 23618 23696 E ClientLifecycleManager: 	at com.android.server.wm.RootWindowContainer.performSurfacePlacement(qb/104310738 3cd2a220724be75d398de93d6ef1088eb63aa6fa83def573e4828aa7ae081c44:9)
+02-02 08:49:22.515 23618 23696 E ClientLifecycleManager: 	at com.android.server.wm.WindowSurfacePlacer.performSurfacePlacement(qb/104310738 3cd2a220724be75d398de93d6ef1088eb63aa6fa83def573e4828aa7ae081c44:152)
+02-02 08:49:22.515 23618 23696 E ClientLifecycleManager: 	at com.android.server.wm.WindowManagerService$H.handleMessage(qb/104310738 3cd2a220724be75d398de93d6ef1088eb63aa6fa83def573e4828aa7ae081c44:93)
+02-02 08:49:22.515 23618 23696 E ClientLifecycleManager: 	at android.os.Handler.dispatchMessage(Handler.java:107)
+02-02 08:49:22.515 23618 23696 E ClientLifecycleManager: 	at android.os.Looper.loopOnce(Looper.java:257)
+02-02 08:49:22.515 23618 23696 E ClientLifecycleManager: 	at android.os.Looper.loop(Looper.java:342)
+02-02 08:49:22.515 23618 23696 E ClientLifecycleManager: 	at android.os.HandlerThread.run(HandlerThread.java:85)
+02-02 08:49:22.515 23618 23696 E ClientLifecycleManager: 	at com.android.server.ServiceThread.run(qb/104310738 3cd2a220724be75d398de93d6ef1088eb63aa6fa83def573e4828aa7ae081c44:13)
+02-02 08:49:22.556 24107 24107 E {OngoingActivityController}: getTaskInfo find task 1634 fail. taskInfoList.size:3
+02-02 08:49:22.559 24635 26547 E FrameEvents: addRelease: Did not find frame.
+02-02 08:49:22.604  1196  1196 E SurfaceFlinger: Out of order buffers detected for RequestedLayerState{com.sec.android.app.launcher/com.sec.android.app.launcher.activities.LauncherActivity$_24635#90154 parentId=56999} producedId=546 frameNumber=56 -> producedId=546 frameNumber=2
+02-02 08:49:22.620  1196  1196 E SurfaceFlinger: Out of order buffers detected for RequestedLayerState{com.sec.android.app.launcher/com.sec.android.app.launcher.activities.LauncherActivity$_24635#90154 parentId=56999} producedId=546 frameNumber=56 -> producedId=546 frameNumber=3
+02-02 08:49:22.637  1196  1196 E SurfaceFlinger: Out of order buffers detected for RequestedLayerState{com.sec.android.app.launcher/com.sec.android.app.launcher.activities.LauncherActivity$_24635#90154 parentId=56999} producedId=546 frameNumber=56 -> producedId=546 frameNumber=4
+02-02 08:49:22.654  1196  1196 E SurfaceFlinger: Out of order buffers detected for RequestedLayerState{com.sec.android.app.launcher/com.sec.android.app.launcher.activities.LauncherActivity$_24635#90154 parentId=56999} producedId=546 frameNumber=56 -> producedId=546 frameNumber=5
+02-02 08:49:22.670  1196  1196 E SurfaceFlinger: Out of order buffers detected for RequestedLayerState{com.sec.android.app.launcher/com.sec.android.app.launcher.activities.LauncherActivity$_24635#90154 parentId=56999} producedId=546 frameNumber=56 -> producedId=546 frameNumber=6
+02-02 08:49:22.684 24635 24635 E SurfaceComposerClient: SurfaceComposerClient::Transaction::setAlpha: invalid alpha -0.038022, clamping
+02-02 08:49:22.687  1196  1196 E SurfaceFlinger: Out of order buffers detected for RequestedLayerState{com.sec.android.app.launcher/com.sec.android.app.launcher.activities.LauncherActivity$_24635#90154 parentId=56999} producedId=546 frameNumber=56 -> producedId=546 frameNumber=7
+02-02 08:49:22.700 24635 24635 E SurfaceComposerClient: SurfaceComposerClient::Transaction::setAlpha: invalid alpha -0.047921, clamping
+02-02 08:49:22.704  1196  1196 E SurfaceFlinger: Out of order buffers detected for RequestedLayerState{com.sec.android.app.launcher/com.sec.android.app.launcher.activities.LauncherActivity$_24635#90154 parentId=56999} producedId=546 frameNumber=56 -> producedId=546 frameNumber=8
+02-02 08:49:22.717 24635 24635 E SurfaceComposerClient: SurfaceComposerClient::Transaction::setAlpha: invalid alpha -0.020584, clamping
+02-02 08:49:22.720  1196  1196 E SurfaceFlinger: Out of order buffers detected for RequestedLayerState{com.sec.android.app.launcher/com.sec.android.app.launcher.activities.LauncherActivity$_24635#90154 parentId=56999} producedId=546 frameNumber=56 -> producedId=546 frameNumber=9
+02-02 08:49:22.737  1196  1196 E SurfaceFlinger: Out of order buffers detected for RequestedLayerState{com.sec.android.app.launcher/com.sec.android.app.launcher.activities.LauncherActivity$_24635#90154 parentId=56999} producedId=546 frameNumber=56 -> producedId=546 frameNumber=10
+02-02 08:49:22.753  1196  1196 E SurfaceFlinger: Out of order buffers detected for RequestedLayerState{com.sec.android.app.launcher/com.sec.android.app.launcher.activities.LauncherActivity$_24635#90154 parentId=56999} producedId=546 frameNumber=56 -> producedId=546 frameNumber=11
+02-02 08:49:22.906 10939 11178 E msys    : E[S MSync]_ModularSyncHandleNetworkResponse(1691)=>DB[231] - Encountered a network error (2002: StreamGroupNetworkRequest request cancelled: max retries reached; last err (TransientError domain: MNSSecureTCP code: 1 detail: SecureTCP connection establish timeout))
+02-02 08:49:22.906 10939 11178 E msys    : E[S MSync]_ModularSyncHandleNetworkErrorResponse(1406)=>DB[231] - handle network error response
+02-02 08:49:22.909 10939 11138 E msys    : E[N mns]_OnDiskCacheGetData(632)=>Start post callback cache refresh DNS resolution
+02-02 08:49:22.914 10939 11138 E msys    : E[N mns]_LogError(228)=>Failed to resolve using system DNS resolver, getaddrinfo(): No address associated with hostname
+02-02 08:49:22.915 10939 11138 E msys    : E[N mns]_OnDiskCacheGetData(632)=>Start post callback cache refresh DNS resolution
+02-02 08:49:22.916 10939 11138 E msys    : E[N mns]_LogError(228)=>Failed to resolve using system DNS resolver, getaddrinfo(): No address associated with hostname
+02-02 08:49:23.205 10638 10970 E msys    : E[N mns]_OnDiskCacheGetData(632)=>Start post callback cache refresh DNS resolution
+02-02 08:49:23.210 10638 10970 E msys    : E[N mns]_LogError(228)=>Failed to resolve using system DNS resolver, getaddrinfo(): No address associated with hostname
+02-02 08:49:23.448 10638 10970 E msys    : E[N mns]_OnDiskCacheGetData(632)=>Start post callback cache refresh DNS resolution
+02-02 08:49:23.452 10638 10970 E msys    : E[N mns]_LogError(228)=>Failed to resolve using system DNS resolver, getaddrinfo(): No address associated with hostname
+02-02 08:49:26.039 10638 11065 E msys    : E[N MQTT]onConnectError(562)=>Connect Error: folly::AsyncSocketException: AsyncSocketException: connect failed, type = Socket not open, errno = 110 (Connection timed out)
+02-02 08:49:28.125 10939 11138 E msys    : E[N mns]_OnDiskCacheGetData(632)=>Start post callback cache refresh DNS resolution
+02-02 08:49:28.130 10939 11138 E msys    : E[N mns]_LogError(228)=>Failed to resolve using system DNS resolver, getaddrinfo(): No address associated with hostname
+02-02 08:49:28.131 10939 11138 E msys    : E[N mns]_OnDiskCacheGetData(632)=>Start post callback cache refresh DNS resolution
+02-02 08:49:28.132 10939 11138 E msys    : E[N mns]_LogError(228)=>Failed to resolve using system DNS resolver, getaddrinfo(): No address associated with hostname
+02-02 08:49:28.372 11810 11984 E fb4a.msys: E[C MEMConnectionManager]__DisconnectIfNeededOnNetworkContextAsyncImpl(1268)=>[Critical] Call WCCConnectionDisconnect with event id: 3
+02-02 08:49:29.130 10638 10970 E msys    : E[N mns]_OnDiskCacheGetData(632)=>Start post callback cache refresh DNS resolution
+02-02 08:49:29.144 10638 10970 E msys    : E[N mns]_LogError(228)=>Failed to resolve using system DNS resolver, getaddrinfo(): No address associated with hostname
+02-02 08:49:29.144 10638 10970 E msys    : E[N mns]_OnDiskCacheGetData(632)=>Start post callback cache refresh DNS resolution
+02-02 08:49:29.146 10638 10970 E msys    : E[N mns]_LogError(228)=>Failed to resolve using system DNS resolver, getaddrinfo(): No address associated with hostname
