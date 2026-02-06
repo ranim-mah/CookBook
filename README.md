@@ -11,9 +11,9 @@
 ## 📸 Screenshots
 
 <div align="center">
-  <img src="screenshots/home.png" width="250" alt="Home"/>
-  <img src="screenshots/recipe.png" width="250" alt="Recipe"/>
-  <img src="screenshots/favorites.png" width="250" alt="Favorites"/>
+  <img src="frontend/screenshots/home.png" width="250" alt="Home"/>
+  <img src="frontend/screenshots/recipe.png" width="250" alt="Recipe"/>
+  <img src="frontend/screenshots/favorites.png" width="250" alt="Favorites"/>
 </div>
 
 ---
