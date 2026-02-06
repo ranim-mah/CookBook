@@ -49,12 +49,6 @@ Contributions are welcome! Feel free to open an issue or submit a pull request.
 
 ---
 
-## 📄 License
-
-MIT License - see [LICENSE](LICENSE) for details.
-
----
-
 <div align="center">
   <p>Made with ❤️</p>
   <p>⭐ Star this repo if you like it!</p>
